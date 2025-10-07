@@ -116,7 +116,7 @@ O projeto estará disponível no URL fornecido pelo Firebase Hosting.
 
 Este projeto foi desenvolvido por:
 
-* Nicholas Santos (Desenvolvedor Principal)
+* Nicholas Santos
 
 * Thiago Luciano (tlsilva89) - Perfil no GitHub: [https://github.com/tlsilva89](https://www.google.com/search?q=https://github.com/tlsilva89)
 
