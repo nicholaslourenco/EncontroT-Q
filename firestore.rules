@@ -1,0 +1,15 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Permite que qualquer um leia e escreva nas coleções `ratings`, `workshops`, e `commitments`.
+    match /ratings/{ratingId} {
+      allow read, write: if true;
+    }
+    match /workshops/{workshopId} {
+      allow read, write: if true;
+    }
+    match /commitments/{commitmentId} {
+      allow read, write: if true;
+    }
+  }
+}
